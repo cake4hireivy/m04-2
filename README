@@ -1,0 +1,17 @@
+Sorting Algorithms Analysis for Linked Lists
+This project implements a linked list structure and two sorting algorithms—Selection Sort and Merge Sort—to demonstrate and compare their time efficiency. Both algorithms are optimized for operation directly on the linked list nodes, minimizing data copying.
+
+Algorithm,Linked List Complexity,Note
+Selection Sort,O(n2),Quadratic complexity; performance degrades quickly as n increases.
+Merge Sort,O(nlogn),Logarithmic complexity; generally the most efficient comparison-based sorting algorithm for linked lists due to easy merging.
+
+
+Prerequisites
+A C++ compiler (e.g., g++, clang) supporting C++11 or later.
+A header file <chrono> for time measurement.
+Build and Run Instructions
+Ensure all source files (main.cpp, SortAnalyzer.h, SortAnalyzer.cpp) are in the same directory.
+Compile the source code: g++ main.cpp SortAnalyzer.cpp -o M05_SortAnalyzer
+Run the Program
+
+The program will automatically run the tests for list sizes 1,10,100,1000 and output the time results to the console, fulfilling the data collection requirement for the graph.
